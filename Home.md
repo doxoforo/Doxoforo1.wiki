@@ -1,4 +1,4 @@
-Doxoforo es en sí mismo una filosofía, en tanto que filosofía significa literalmente "amor a saber".  Doxoforo es otra más de las formas en que puedes acercarte al conocimiento.
+[Doxóforo](doxoforo) es en sí mismo una filosofía, en tanto que filosofía significa literalmente "amor a saber".  Doxoforo es otra más de las formas en que puedes acercarte al conocimiento.
 
 Estamos en una época en la que la gente no quiere etiquetas. Yo creo que es un error de definición. No es que no queramos etiquetas, lo que no queremos son POCAS etiquetas.  Concretamente yo, lo peor que pueden decir de mi es:
 
