@@ -1,5 +1,7 @@
 Doxóforo es una actitud, un comportamiento, una filosofía.
 
+Hay personas incapaces de teorizar en base a una hipótesis, salvo que dicha hipótesis sea altamente probable.  De poco sirve toda la inteligencia, toda la [lógica](logica), todo el substrato científico si la [verdad](verdad) en que creemos nos limita las futuras realidades posibles.
+
 No poseemos, la verdad, ni nos poseen a nosotros. No entendemos la libertad a base de ser independientes, pero tampoco permitimos que nadie hable en nuestro nombre ([nullius in verba](https://es.wikipedia.org/wiki/Nullius_in_verba)).
 
 Doxóforo es una palabra griega compuesta de Doxia y de Foro.  Doxo signicaba para Parménides "opinión" como contraposición a la verdad. Foro etimológicamente se nos cruzan dos conceptos. El foro romano, o el foro arquitectónico romano que viene a ser la plaza o lugar donde se trataban los negocios públicos, los juicios, las reuniones que concernían a todos, y por otro lado el sufijo -foro del griego es "que lleva", y por tanto ambos significados son válidos.  El que lleva una opinión, y el que aporta una opinión en un foro.  Siendo foro, ese lugar "fuera" de los muros (forum) donde todos tienen acceso y derecho por ser lugar público, es decir, una zona de todos.
