@@ -1,7 +1,7 @@
-La filosofía no es más que una tienda de gafas, y las gafas son paradigmas o cosmovisiones de lo que te rodea.
+La filosofía no es más que una tienda de gafas, y cada par de gafas te permiten enterder el mundo a través de unos paradigmas o cosmovisiones de lo que te rodea.
 El chiste está en que no importa cuan raras sean las gafas que llevas, ni de que color veas el mundo a través de ellas.  El verdadero problema lo vas a tener cuando no estés usando las mismas gafas que estén de moda en ese momento. Esas gafas las llamaremos paradigma dominante.
 
-Pero si entras más hacia el fondo de la tienda de filosofía verás que hay gafas específicas para cada campo, para cada ciencia y para cada disciplina de estudio.  Si queremos mirar los astros, necesitaremos muchos aumentos a larga distancia. Si queremos ver las bacterias necesitaremos aumentos pero a corta distancia. Si queremos entender el mundo necesitaremos alejarnos para abstraer y ver el bosque desde fuera.
+Y si entras más hacia el fondo de la tienda de filosofía verás que hay gafas específicas para cada campo, para cada ciencia y para cada disciplina de estudio.  Si queremos mirar los astros, necesitaremos muchos aumentos a larga distancia. Si queremos ver las bacterias necesitaremos aumentos pero a corta distancia. Si queremos entender el mundo necesitaremos alejarnos para abstraer y ver el bosque desde fuera. Si queremos ver el cambio climático necesitaremos vez temeperaturas. Etc, etc.
 
 Ahí es cuando de repente, tenemos un problema en este nuevo mundo disruptivo en el que estamos.  Entendamos disruptivo como una fase de terremotos y volcanes. Todo cambia.  Cada día nacen nuevos campos, nuevas formas de interacción, nuevos mercados, nuevos servicios.  Y cada vez que algo se crea, antes o después llegará un paradigma dominante si el anterior no era lo suficiéntemente bueno.
 
