@@ -17,6 +17,6 @@ Crear un concepto, no implica que nazca desde cero. En algunos casos simplemente
 
 Una vez que tengamos amueblada nuestra mente con todos esos conceptos nuevos, con esas etiquetas nos lanzaremos a crear proyectos tales como:
 
--BeeRonin
+-[BeeRonin](BeeRonin)
 
 
