@@ -12,7 +12,7 @@ En esta wiki intentaré enlazar todos los conceptos que vamos a utilizar más lo
 
 Crear un concepto, no implica que nazca desde cero. En algunos casos simplemente tomaremos un concepto ya existente y lo amoldaremos a nuestro proyecto. Por tanto el primer proyecto es el propio:
 
--Doxoforo.
+-[Doxóforo](Doxoforo)
 
 
 Una vez que tengamos amueblada nuestra mente con todos esos conceptos nuevos, con esas etiquetas nos lanzaremos a crear proyectos tales como:
