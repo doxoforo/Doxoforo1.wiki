@@ -17,17 +17,16 @@ Ahora necesitamos ponerle un premio o castigo a esas cuatro opciones y dicha mat
 
 ¿Por qué se le llama dilema del Prisionero? Pues porque para buscar la mejor analogía se plantea un caso concreto. 
 
-Dos personas que no se conocen de nada, coinciden en la puerta de una joyería justo un día que hay reyertas en la ciudad. Aprovechan la coyuntura para entrar a robar, y se llevan joyas por el valor de un año de trabajo. Sin embargo tienen la mala suerte de ser capturados por la policía dos dias después gracias a unas cámaras de vigilancia de la calle.
+Dos personas que no se conocen de nada, coinciden en la puerta de una joyería justo un día que hay reyertas en la ciudad. Aprovechan la coyuntura para entrar a robar. Sin embargo tienen la mala suerte de ser capturados por la policía dos dias después gracias a unas cámaras de vigilancia de la calle.
 Dichas cámara no pueden demostrar cuanto robaron, ni si quiera si robaron, pero se les vio la cara y estaban por allí aquel dia asi que la policia prueba a ver si consigue que se delanten el uno al otro. Les proponen el siguiente negocio.
 
-Si delatas al otro, le caerán 4 años de carcel por robar, y a ti solo 1 año, puesto que tenías información de un delito que lo estabas ocultando serían 2 años, pero por colaborar restaremos en un año.
+Si delatas al otro, le caerán 4 años de carcel por robar más un año por mentir, y a ti solo 1 año, puesto que tenías información de un delito que lo estabas ocultando serían 2 años, pero por colaborar te restann un año.
 Da igual si eres Einstein o una ameba. Esta propuesta es exactamente la misma que le ofrecen al otro ladrón y el no me conoce de nada, como yo no lo conozco de nada.  Que sera de mi familia, de mis hijos si voy a la cárcel. Necesito papel y boli.  Hago la matriz de 2 x 2 y me sale lo siguiente
                  Yo-Coop          Yo-Desierto
-El Coop        Yo +1, El +1           Yo 0, El -4
-El Desierta    Yo -4, El -1           Yo -3, El -3
+El Coop        Yo 0, El 0           Yo -1, El -5
+El Desierta    Yo -5, El -1           Yo -3, El -3
 
-En el caso de que los dos desierten y delaten al otro los dos cumplen 4 años, pero con el premio de 1 año por colaborar cada uno. Por supuesto, al delatar voy un año a la carcel pero si no me han delatado no he de devolver el botin, así que 
-Si nos ponemos en el perfil de cada uno de los ladrones por separado, o sea, si nos ponemos en su piel: lo mejor que podemos hacer es desertar. Porque para nosotros no tiene ninguna de las opciones del otro más probabilidad así que hay un 50% de que me delate y en ese caso a mi me interesa delatarle tambien para que solo me caigan 3 años y un 50% de que no me delate y 
+El delito de robo son 4 años, mas 1 año de agrabante por no colaborar si se demuestra o 4 años menos 1 año
+En el caso de que los dos desierten y delaten al otro los dos cumplen 4 años, pero con el premio de 1 año por colaborar.
 
-
-
+Por tanto si delato o bien me cae un año o me caen 3 y cada una de las dos opciones dependen de la decision del otro y a priori son equiproblables puesto que no tengo ningun dato para pensar que vaya a hacer una cosa u otra. Por tanto 50% de 1 año y 50% de 3, de media tengo 2 años. Si coopero tengo 50% de cero o 50% de 5 con lo que de media tengo 2,5 años. Si tuviera alguna razon para pensar que hay mas posibilidades de que cooperara me interesaría cooperar pero es que no tengo ninguna razon. Al contrario, si el está pensando igual que yo, el tambien tiene mas interés en desertar.
