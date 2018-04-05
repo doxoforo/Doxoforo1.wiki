@@ -30,3 +30,11 @@ El delito de robo son 4 años, mas 1 año de agrabante por no colaborar si se de
 En el caso de que los dos desierten y delaten al otro los dos cumplen 4 años, pero con el premio de 1 año por colaborar.
 
 Por tanto si delato o bien me cae un año o me caen 3 y cada una de las dos opciones dependen de la decision del otro y a priori son equiproblables puesto que no tengo ningun dato para pensar que vaya a hacer una cosa u otra. Por tanto 50% de 1 año y 50% de 3, de media tengo 2 años. Si coopero tengo 50% de cero o 50% de 5 con lo que de media tengo 2,5 años. Si tuviera alguna razon para pensar que hay mas posibilidades de que cooperara me interesaría cooperar pero es que no tengo ninguna razon. Al contrario, si el está pensando igual que yo, el tambien tiene mas interés en desertar.
+
+Si alguien tiene problemas conceptuales con el pago en años puede cambiar cada año por 1000€.  Y si alguien tiene problemas por que todos los pagos sean negativos que se plantee que el botín del robo fueron exactamente 5000 €.  De esta forma la tabla seria la siguiente.
+
+                 Yo-Coop                       Yo-Desierto
+El Coop        Yo 5.000€ , El 5000€       Yo 4.000€, El 0€ (entregar todo el botín)
+El Desierta    Yo 0€, El 4.000€           Yo 2.000€, El 2.000€
+
+Es totalmente psicológico si los valores son totalmente positivos, totalmente negativos o mitad y mitad. Matemáticamente no hay diferencia.
