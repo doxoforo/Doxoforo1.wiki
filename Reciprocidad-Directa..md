@@ -1,0 +1,1 @@
+Una vez que tenemos definido el[dilema del prisionero](dilema-del-prisionero) nos encontramos con la mágica situación de que, paradógicamente, hay que desertar en el dilema del prisionero, pero si vamos a tener infinitas interacciones con distintos ladrones sorpresivamente, desertar siempre NO es la mejor opción.
