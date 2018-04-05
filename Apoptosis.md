@@ -1,0 +1,6 @@
+No nos extenderemos.  Un una estructura de teoría de juegos que tenga más niveles, de repente el nivel de "yo" sube a otro nivel, hurtando la prioridad de existencia a las unidades del nivel inferior.
+
+Por ejemplo. En un animal pluricelular, las celulas de piel (dermis), mueren para formar la epidermis y proteger a todo el animal. Las celulas del intestino trabajan mucho y muy rápido para aportar nutrientes al cuerpo, lo que le provoca una alta probabilidad de desarrollar errores de copia, o sea transmutarse en celular potencialmente cancerígenas. Su programación a morir pronto evita entrar en una fase de errores de copia de arn, o de cualquier otro tipo.
+Las amebas Dictyostelium discoideum, en un momento dado donde el se acaban los nutrientes en una zona, y sin ser un ser pluricelular, como colonia, un 20% de ellas muere creando una estructura callosa en forma de tallo por donde suben el resto de amebas hasta un nuevo estrato donde haya comida.
+
+De repente, morir, es una estrategia para la colonia.
